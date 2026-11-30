@@ -1,3 +1,9 @@
+2026.11.30, v1.1.0
+
+feature:
+- 5fdf424 redstd: supertape v13.6.2
+- 6408689 redstd: autodetect
+
 2026.04.15, v1.0.2
 
 fix:
