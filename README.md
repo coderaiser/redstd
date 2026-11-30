@@ -33,7 +33,6 @@ const input = await readStdin();
 
 if (!input) {
     console.log(await readFile('./README.md'));
-    process.exit();
 }
 
 console.log(input);
@@ -46,8 +45,12 @@ You can set the `type` option to stop this check. Set `type` to `string` to get 
 ```js
 import {readStdin} from 'redstd';
 
-const text = await readStdin({type: 'string'});
-const buffer = await readStdin({type: 'buffer'});
+const text = await readStdin({
+    type: 'string',
+});
+const buffer = await readStdin({
+    type: 'buffer',
+});
 ```
 
 ## License
