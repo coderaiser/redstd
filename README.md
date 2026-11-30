@@ -39,6 +39,17 @@ if (!input) {
 console.log(input);
 ```
 
+`readStdin()` checks the input type. If the input is valid UTF-8 text, `readStdin()` gives a `string`. If the input is not valid UTF-8 text, `readStdin()` gives a `Buffer`.
+
+You can set the `type` option to stop this check. Set `type` to `string` to get a `string`. Set `type` to `buffer` to get a `Buffer`.
+
+```js
+import {readStdin} from 'redstd';
+
+const text = await readStdin({type: 'string'});
+const buffer = await readStdin({type: 'buffer'});
+```
+
 ## License
 
 MIT
