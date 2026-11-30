@@ -48,6 +48,7 @@ import {readStdin} from 'redstd';
 const text = await readStdin({
     type: 'string',
 });
+
 const buffer = await readStdin({
     type: 'buffer',
 });
